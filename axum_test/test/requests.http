@@ -1,0 +1,14 @@
+# Start the server first: cargo run
+@baseUrl = http://127.0.0.1:3000
+
+### Health check - expect 200 "pong"
+GET {{baseUrl}}/ping
+
+### Sum 1..100 - expect 200 "5050"
+POST {{baseUrl}}/sum?n=100
+
+### n must be larger than 0 - expect 400
+POST {{baseUrl}}/sum?n=-3
+
+### n missing - expect 400
+POST {{baseUrl}}/sum

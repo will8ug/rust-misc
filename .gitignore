@@ -8,6 +8,7 @@ desktop.ini
 Session.vim
 .cproject
 .idea
+.openidea/
 *.iml
 .vscode
 .project
